@@ -11,7 +11,7 @@
     {
       "groupName": "all dependencies",
       "matchManagers": [
-        "uv",
+        "pep621",
         "github-actions"
       ],
       "matchPackageNames": [
